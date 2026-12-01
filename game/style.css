@@ -1,0 +1,19 @@
+/* Starlight Greenhouse — page chrome only; the game itself is canvas-drawn. */
+html, body { margin: 0; padding: 0; background: #060d18; }
+#wrap { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+#stage {
+  width: min(1280px, 100vw);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  background: #0a1420;
+  cursor: none;
+  display: block;
+  box-shadow: 0 0 60px #ffd43b22;
+}
+#foot {
+  color: #ffffff88;
+  font: 13px Trebuchet MS, Verdana, sans-serif;
+  text-align: center;
+  max-width: 900px;
+  margin: 10px 16px 0;
+}
